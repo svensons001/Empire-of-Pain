@@ -10,37 +10,40 @@
 <meta property="og:type" content="music.song">
 <style>
   :root { color-scheme: dark; }
-  body { margin:0; background:#0b0d10; color:#e8e6df; font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
-         display:flex; justify-content:center; padding:40px 16px; }
-  .card { max-width:560px; width:100%; }
-  img.cover { width:100%; aspect-ratio:1/1; object-fit:cover; border-radius:6px; display:block; }
-  h1 { font-size:1.6rem; letter-spacing:.12em; margin:22px 0 4px; text-transform:uppercase; }
-  .artist { color:#9aa3ad; margin:0 0 14px; }
-  audio { width:100%; margin:10px 0 6px; }
-  .meta { color:#7d858e; font-size:.85rem; margin:6px 0 18px; }
-  .credit { color:#7d858e; font-size:.8rem; line-height:1.5; border-top:1px solid #22262b; padding-top:14px; }
-  .embedbox { margin-top:22px; }
-  .embedbox p { color:#7d858e; font-size:.8rem; margin:0 0 8px; }
-  iframe { width:100%; max-width:460px; height:680px; border:0; border-radius:6px; background:#0b0d10; }
-  code { display:block; background:#14171b; color:#9aa3ad; padding:10px; border-radius:6px;
-         font-size:.72rem; overflow-x:auto; white-space:pre; }
+  html, body { margin:0; padding:0; background:#0a0a0c; }
+  body { display:flex; justify-content:center; padding:28px 0; font-family: system-ui, -apple-system, "Segoe UI", sans-serif; color:#e8e6df; }
+  .card { width:460px; box-sizing:border-box; padding:22px; background:#131316; }
+  img.cover { width:100%; aspect-ratio:1/1; height:auto; object-fit:contain; border-radius:10px; display:block; }
+  h1 { font-size:1.05rem; letter-spacing:.14em; margin:14px 0 2px; font-weight:700; text-transform:uppercase; }
+  p.artist { margin:0 0 12px; color:#d8d5cc; font-size:.8rem; letter-spacing:.18em; }
+  audio { width:100%; height:44px; display:block; }
+  p.meta { color:#9a978e; font-size:.7rem; margin:10px 0 0; letter-spacing:.06em; }
+  p.license { color:#9a978e; font-size:.7rem; margin:14px 0 0; letter-spacing:.04em; border-top:1px solid #26262b; padding-top:12px; }
+  p.license a { color:#d8d5cc; }
+  p.credit { color:#9a978e; font-size:.7rem; margin:10px 0 0; line-height:1.6; }
+  .embedbox { margin-top:18px; }
+  .embedbox p { color:#9a978e; font-size:.7rem; margin:0 0 8px; letter-spacing:.06em; }
+  iframe { width:100%; height:680px; border:0; border-radius:10px; background:#0a0a0c; display:block; }
+  code { display:block; background:#0f0f12; color:#9a978e; padding:10px; border-radius:6px;
+         font-size:.68rem; overflow-x:auto; white-space:pre; margin-top:8px; }
 </style>
 </head>
 <body>
-<div class="card">
+<main class="card">
   <img class="cover" src="assets/cover.jpg" alt="Empire of Pain — White-Label-Cover">
   <h1>Empire of Pain</h1>
-  <p class="artist">Sven</p>
+  <p class="artist">SVEN · UK-UNDERGROUND DNB</p>
   <audio controls preload="metadata" src="assets/empire_of_pain.mp3"></audio>
-  <p class="meta">UK-Underground Drum'n'Bass · 174 BPM · 3:42</p>
+  <p class="meta">174 BPM · 3:42</p>
   <p class="credit">Produced in collaboration with Clowy<br>
-  (c) 2026 Sven Hotzkow — alle Rechte vorbehalten / all rights reserved.<br>
-  „Empire of Pain“ ist eine Werkmarke von Sven Hotzkow.</p>
+  (c) 2026 Sven Hotzkow — alle Rechte vorbehalten / all rights reserved.</p>
+  <p class="license">Proprietäre Lizenz © 2026 Sven Hotzkow — Details im Repository:
+  <a href="https://github.com/svensons001/Empire-of-Pain/blob/main/LICENSE">LICENSE</a></p>
   <div class="embedbox">
-    <p>Player für die eigene Seite:</p>
+    <p>PLAYER FÜR DIE EIGENE SEITE:</p>
     <iframe src="embed.html" title="Empire of Pain — Player" loading="lazy"></iframe>
     <code>&lt;iframe src="https://svensons001.github.io/Empire-of-Pain/embed.html" width="460" height="680" style="border:0"&gt;&lt;/iframe&gt;</code>
   </div>
-</div>
+</main>
 </body>
 </html>
