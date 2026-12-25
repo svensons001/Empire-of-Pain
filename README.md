@@ -13,17 +13,17 @@ Polyform Noncommercial 1.0.0 - Copyright (c) 2026 Sven Hotzkow
 | `assets/empire_of_pain.mp3` | Finaler Master (UK-Underground DnB, 174 BPM) |
 | `assets/cover.jpg` | White-Label-Cover (1400 px) |
 | `assets/og.jpg` | Open-Graph-Bild (1200×630) |
-| `LICENSE` | Proprietary license + trademark notice |
+| `LICENSE` | Polyform Noncommercial 1.0.0 + trademark notice |
 
 ## License
 
-Proprietary. **Copyright (c) 2026 Sven Hotzkow — all rights reserved.**
+Polyform Noncommercial 1.0.0. **Copyright (c) 2026 Sven Hotzkow.**
 "Empire of Pain" is a work trademark (Werkmarke) of Sven Hotzkow. No open-source license is granted;
 redistribution or upload of the audio without prior written permission is prohibited.
 See [LICENSE](LICENSE).
 
 ---
 
-Proprietär. **Copyright (c) 2026 Sven Hotzkow — alle Rechte vorbehalten.**
+Polyform Noncommercial 1.0.0. **Copyright (c) 2026 Sven Hotzkow.**
 „Empire of Pain“ ist eine Werkmarke von Sven Hotzkow. Es wird keine Open-Source-Lizenz gewährt;
 Weiterverbreitung oder Upload des Audios ohne schriftliche Genehmigung untersagt (siehe LICENSE).
