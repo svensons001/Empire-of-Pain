@@ -8,7 +8,7 @@ Embed player: https://svensons001.github.io/Empire-of-Pain/embed.html
 
 | Datei | Zweck |
 |---|---|
-| `index.html` | Landing mit Cover, Player, Credits, Lizenz-Hinweis, Embed-Snippet |
+Polyform Noncommercial 1.0.0 - Copyright (c) 2026 Sven Hotzkow
 | `embed.html` | Reiner Player (460×680) zum Einbetten |
 | `assets/empire_of_pain.mp3` | Finaler Master (UK-Underground DnB, 174 BPM) |
 | `assets/cover.jpg` | White-Label-Cover (1400 px) |
